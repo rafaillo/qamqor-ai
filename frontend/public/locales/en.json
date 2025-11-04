@@ -1,0 +1,150 @@
+{
+  "nav": {
+    "home": "Home",
+    "check": "Suitability",
+    "antibiotics": "Antibiotics",
+    "labs": "Labs",
+    "tb": "TB Triage",
+    "journal": "Journal",
+    "pharmacy": "Pharmacy",
+    "privacy": "Privacy"
+  },
+  "footer": {
+    "tagline": "Built in Kazakhstan to keep communities safer.",
+    "disclaimer": "Decision support only"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "required": "This field is required."
+  },
+  "global": {
+    "talkToPharmacist": "Talk to a pharmacist or doctor for personal care.",
+    "clinicDisclaimer": "Clinic locations may change — call ahead before traveling."
+  },
+  "home": {
+    "hero": "Ingredient-first confidence for every self-care decision",
+    "subhero": "QamqorAI checks medicine ingredients, lab results, and TB risk in your language. Always double-check with a clinician.",
+    "cta": "Check ingredients",
+    "secondaryCta": "Find pharmacy partners",
+    "cards": {
+      "ingredients": {
+        "title": "Safer combinations",
+        "subtitle": "Instant ingredient safety labels",
+        "body": "Highlight allergy conflicts, pregnancy cautions, halal and vegan status, and evidence for your symptoms."
+      },
+      "tb": {
+        "title": "TB navigation",
+        "subtitle": "Know when to get screened",
+        "body": "Answer a few questions to see your risk bucket and where to test nearby."
+      }
+    },
+    "banner": {
+      "title": "What you get",
+      "body": "Evidence snippets, plain-language reasons, and partner pharmacies in one place.",
+      "badge": "beta",
+      "points": [
+        "Multilingual support (English, Russian, Kazakh)",
+        "YAML rules you can audit",
+        "Mock pharmacy pricing for pilots"
+      ]
+    }
+  },
+  "check": {
+    "title": "Ingredient suitability",
+    "subtitle": "Paste active ingredients and tell us what you are treating.",
+    "form": {
+      "ingredients": "Ingredients",
+      "symptom": "Symptom or diagnosis",
+      "conditions": "Conditions",
+      "allergies": "Allergies",
+      "meds": "Current medicines",
+      "flags": "Flags (pregnant, child)",
+      "submit": "Run rules",
+      "loading": "Checking..."
+    },
+    "resultTitle": "Preliminary assessment",
+    "labels": {
+      "safety": "Safety",
+      "effectiveness": "Effectiveness",
+      "references": "References"
+    }
+  },
+  "antibiotics": {
+    "title": "Antibiotic stewardship",
+    "subtitle": "Flag duplicate doses and likely viral scenarios.",
+    "form": {
+      "symptom": "Main symptom",
+      "products": "Products or actives",
+      "submit": "Check misuse"
+    },
+    "resultTitle": "Misuse review"
+  },
+  "labs": {
+    "title": "Lab result explainer",
+    "subtitle": "Paste values or drop a PDF (OCR coming soon).",
+    "cta": "Parse labs",
+    "resultTitle": "Panels",
+    "reference": "Reference",
+    "unknown": "Not provided"
+  },
+  "tb": {
+    "title": "TB triage & navigation",
+    "subtitle": "Community-friendly screener with clinic pointers.",
+    "symptoms": {
+      "title": "Symptoms",
+      "items": ["Cough", "Night sweats", "Weight loss", "Fever"]
+    },
+    "exposures": {
+      "title": "Exposure",
+      "items": ["Contact", "Travel", "Healthcare work"]
+    },
+    "duration": "How many weeks?",
+    "submit": "Estimate my risk",
+    "resultTitle": "Risk guidance"
+  },
+  "journal": {
+    "title": "Adherence & side-effect journal",
+    "subtitle": "Keep personal notes — stored locally in QamqorAI.",
+    "form": {
+      "dose": "Dose",
+      "time": "Time",
+      "note": "Notes",
+      "sideEffect": "Side-effect",
+      "submit": "Save entry"
+    },
+    "entries": "Recent entries",
+    "trends": "Insights",
+    "noTrends": "Add a few entries to see patterns.",
+    "authNeeded": "Sign in with the demo account to store entries.",
+    "localReminder": "Reminders stay on this device — we never send notifications yet."
+  },
+  "pharmacy": {
+    "title": "Partner pharmacy transparency",
+    "subtitle": "Search mock data while we onboard partners.",
+    "search": "Search",
+    "results": "Available stock",
+    "ingredient": "Ingredient",
+    "stock": "Stock",
+    "eta": "Pickup in about {minutes} minutes",
+    "reserve": "Reserve",
+    "empty": "No matches yet — try another ingredient."
+  },
+  "privacy": {
+    "title": "Privacy & data use",
+    "subtitle": "We minimise data and explain what happens behind the scenes.",
+    "sections": [
+      {
+        "heading": "Data minimisation",
+        "body": "We only store journal entries for signed-in users. Ingredient checks and triage requests are processed in-memory."
+      },
+      {
+        "heading": "Cookies",
+        "body": "We set one secure cookie for authentication. Language preferences are saved locally."
+      },
+      {
+        "heading": "Future roadmap",
+        "body": "OCR and partner APIs will require updated consents. We will publish changes before launch."
+      }
+    ]
+  }
+}

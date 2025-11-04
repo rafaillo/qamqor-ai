@@ -1,0 +1,65 @@
+allergies:
+  paracetamol:
+    severity: not_recommended
+    message: "Paracetamol listed in profile allergies. Avoid use."
+    references:
+      - "NHS Medicines A-Z: Paracetamol"
+  ibuprofen:
+    severity: not_recommended
+    message: "Ibuprofen allergy recorded."
+    references:
+      - "MHRA: Ibuprofen hypersensitivity guidance"
+flags:
+  pregnant:
+    ingredients:
+      - ibuprofen
+      - ethanol
+    severity: caution
+    message: "Pregnancy flag detected — avoid NSAIDs like ibuprofen in 3rd trimester and limit ethanol excipients."
+    references:
+      - "ACOG Practice Bulletin: Use of NSAIDs in pregnancy"
+  child:
+    ingredients:
+      - aspirin
+    severity: caution
+    message: "Children should avoid aspirin-containing products due to Reye syndrome risk."
+interactions:
+  warfarin:
+    interacts_with:
+      - ibuprofen
+      - aspirin
+    severity: caution
+    message: "NSAIDs like ibuprofen increase bleeding risk when combined with warfarin."
+    references:
+      - "BMJ: Anticoagulant and NSAID interaction"
+  metformin:
+    interacts_with:
+      - ethanol
+    severity: caution
+    message: "Ethanol can worsen lactic acidosis risk in metformin users."
+badges:
+  halal:
+    label: halal_friendly
+    matches:
+      - paracetamol
+      - ibuprofen
+  vegan:
+    label: vegan_friendly
+    matches:
+      - paracetamol
+  contains_ethanol:
+    label: contains_ethanol
+    matches:
+      - ethanol
+  contains_gelatin:
+    label: contains_gelatin
+    matches:
+      - gelatin
+  not_halal:
+    label: not_halal
+    matches:
+      - gelatin
+  not_vegan:
+    label: not_vegan
+    matches:
+      - gelatin

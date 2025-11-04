@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-900: #0b3f37;
+  --brand-700: #0e6f5f;
+  --brand-600: #0fa380;
+  --brand-400: #34d399;
+  --ink-900: #0b3f37;
+  --bg-soft: #f7f4ee;
+}
+
+body {
+  background: var(--bg-soft);
+  color: var(--ink-900);
+}
+
+a {
+  color: var(--brand-600);
+  font-weight: 600;
+}
+
+.button-primary {
+  @apply bg-brand-600 text-white px-5 py-2 rounded-xl shadow-soft transition hover:bg-brand-700;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-md p-6 border border-brand-400/10;
+}
+
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full bg-brand-400/20 text-brand-700 text-sm font-medium mr-2 mb-2;
+}
+
+.banner {
+  @apply rounded-xl border border-brand-400/30 bg-brand-400/10 p-3 text-sm;
+}

@@ -1,0 +1,16 @@
+hemoglobin:
+  ref_range: "120-160 g/L"
+  note: "Low values may indicate anemia."
+  advice: "If persistently low or symptomatic (fatigue, dizziness), consult a clinician."
+alt:
+  ref_range: "7-56 U/L"
+  note: "Higher levels can indicate liver inflammation."
+  advice: "If ALT is >2x upper limit or symptoms present, seek medical review."
+ast:
+  ref_range: "10-40 U/L"
+  note: "Consider trends with ALT; isolated mild elevations can be transient."
+  advice: "Discuss persistent elevation with a doctor."
+glucose:
+  ref_range: "4.0-6.0 mmol/L (fasting)"
+  note: "Single reading can't diagnose diabetes."
+  advice: "If consistently high or with symptoms (thirst, polyuria), schedule a check."

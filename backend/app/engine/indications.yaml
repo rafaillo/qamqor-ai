@@ -1,0 +1,51 @@
+default_effectiveness: unclear
+paracetamol:
+  indications:
+    - name: headache
+      aliases: ["headache", "tension headache"]
+      effectiveness: supported
+      message: "Paracetamol is first-line for mild headache relief in many clinical guidelines."
+      reference: "WHO Essential Medicines List"
+    - name: fever
+      aliases: ["fever", "pyrexia"]
+      effectiveness: supported
+      message: "Paracetamol helps reduce fever and discomfort."
+      reference: "WHO Essential Medicines List"
+ibuprofen:
+  indications:
+    - name: headache
+      aliases: ["migraine", "headache"]
+      effectiveness: supported
+      message: "NSAID like ibuprofen can address inflammatory pain sources."
+      reference: "NICE CG150"
+    - name: sprain
+      aliases: ["sprain", "muscle pain"]
+      effectiveness: supported
+      message: "Short courses improve musculoskeletal pain."
+      reference: "BMJ Best Practice"
+amoxicillin:
+  indications:
+    - name: bacterial infection
+      aliases: ["otitis", "sinusitis", "strep throat"]
+      effectiveness: supported
+      message: "Amoxicillin targets common community bacterial infections."
+      reference: "IDSA Outpatient Antibiotic Guidance"
+    - name: viral infection
+      aliases: ["cold", "flu", "viral"]
+      effectiveness: not_supported
+      message: "Antibiotics like amoxicillin do not treat viral illnesses."
+      reference: "CDC Antibiotic Awareness"
+ethanol:
+  indications:
+    - name: excipient
+      aliases: ["solvent", "excipient"]
+      effectiveness: unclear
+      message: "Ethanol present as excipient; review suitability for sensitive populations."
+      reference: "BP Monographs"
+gelatin:
+  indications:
+    - name: capsule
+      aliases: ["capsule", "shell"]
+      effectiveness: unclear
+      message: "Gelatin capsule shells may not be halal or vegan."
+      reference: "Halal Pharma Guidelines"
